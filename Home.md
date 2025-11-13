@@ -1,0 +1,107 @@
+<html>
+<header>
+<h3>NaDa techniques</h3>
+</header>
+<body>
+    <p>Detailed description of NaDa techniques definitions.</p> 
+
+<table border="1">
+    <tr>
+        <th>technique_group/th>
+        <th>general_technique</th>
+        <th>technique</th>
+        <th>technique_description</th>
+    </tr>
+    
+<tr>	<td>	add	</td>	<td>	bonding	</td>	<td>	direct bonding	</td>	<td>	Bonding substrates, typically silicon wafers, without any interposer, applying thermal budget. It requires highly clean and smooth surfaces. It is based on chemical bonds between the surfaces	</td>	</tr>
+<tr>	<td>	add	</td>	<td>	bonding	</td>	<td>	anodic bonding	</td>	<td>	 Mostly used for connecting silicon/glass and metal/glass through electric fields	</td>	</tr>
+<tr>	<td>	add	</td>	<td>	bonding	</td>	<td>	thermalcompression bonding	</td>	<td>	 Two metals  are brought into atomic contact applying force and heat simultaneously.The diffusion requires atomic contact between the surfaces due to the atomic motion. The atoms migrate from one crystal lattice to the other one based on crystal lattice vibration.This atomic interaction sticks the interface together. 	</td>	</tr>
+<tr>	<td>	add	</td>	<td>	synthesis	</td>	<td>	Adsorption	</td>	<td>	retention, by physical or chemical forces, of gas molecules, dissolved substances or liquids by the surfaces of solids or liquids with which they are in contact	</td>	</tr>
+<tr>	<td>	add	</td>	<td>	synthesis	</td>	<td>	Atomic Layer Deposition ALD	</td>	<td>	process of fabricating uniform conformal films through the cyclic deposition of material through self-terminating surface reactions that enable thickness control at the atomic scale	</td>	</tr>
+<tr>	<td>	add	</td>	<td>	synthesis	</td>	<td>	catalytic chemical vapour deposition CCVD	</td>	<td>	chemical vapour deposition  based on the decomposition of gaseous molecules in the presence of a catalyst	</td>	</tr>
+<tr>	<td>	add	</td>	<td>	synthesis	</td>	<td>	Chemical Vapour Deposition CVD	</td>	<td>	deposition of a solid material onto a substrate by chemical reaction of a gaseous precursor or mixture of precursors, commonly initiated by heat	</td>	</tr>
+<tr>	<td>	add	</td>	<td>	synthesis	</td>	<td>	dip coating	</td>	<td>	creation of a thin film by dipping a substrate into a solution containing the material of interest	</td>	</tr>
+<tr>	<td>	add	</td>	<td>	synthesis	</td>	<td>	Electrodeposition, electroplating	</td>	<td>	deposition of material onto an electrode surface from ions in solution by electrochemical reduction	</td>	</tr>
+<tr>	<td>	add	</td>	<td>	synthesis	</td>	<td>	Electroless deposition	</td>	<td>	autocatalytic deposition of material onto a solid surface from ions in solution in the presence of a soluble reducing agent	</td>	</tr>
+<tr>	<td>	add	</td>	<td>	synthesis	</td>	<td>	electro-spray	</td>	<td>	deposition of material onto a surface by pressurization through a nozzle held at an applied voltage	</td>	</tr>
+<tr>	<td>	add	</td>	<td>	synthesis	</td>	<td>	evaporation	</td>	<td>	process in which a material is vaporized by heating in high or ultra-high vacuum conditions for subsequent deposition onto a substrate	</td>	</tr>
+<tr>	<td>	add	</td>	<td>	synthesis	</td>	<td>	focused electron-beam deposition	</td>	<td>	chemical vapour deposition  using a focused, concentrated stream of electrons to induce localized reactions of molecules from a precursor gas onto a surface	</td>	</tr>
+<tr>	<td>	add	</td>	<td>	synthesis	</td>	<td>	focused ion-beam deposition FIB deposition	</td>	<td>	ion induced formation and transfer of a material onto the surface of a substrate. FIB-assisted chemical vapour deposition  occurs when a gas, such as tungsten hexacarbonyl (W(CO)6), is introduced to the vacuum chamber and allowed to chemisorb onto the sample. By scanning an area with the beam, the precursor gas will be decomposed into volatile and non-volatile components; the non-volatile component, such as tungsten, remains on the surface as a deposit. This is useful, as the deposited metal can be used as a sacrificial layer, to protect the underlying sample from the destructive sputtering of the beam. Other materials such as platinum can also be deposited	</td>	</tr>
+<tr>	<td>	add	</td>	<td>	synthesis	</td>	<td>	Molecular beam epitaxy MBE	</td>	<td>	process of growing single crystals in which beams of atoms or molecules are deposited on a single-crystal substrate in vacuum, giving rise to crystals whose crystallographic orientation is in registry with that of the substrate. The beam is defined by allowing the vapour to escape from the evaporation zone to a high vacuum zone through a small orifice	</td>	</tr>
+<tr>	<td>	add	</td>	<td>	synthesis	</td>	<td>	Physical Vapour Deposition PVD	</td>	<td>	process of depositing a coating by vaporizing and subsequently condensing an element or compound, usually in a high vacuum	</td>	</tr>
+<tr>	<td>	add	</td>	<td>	synthesis	</td>	<td>	sputter deposition	</td>	<td>	physical vapour deposition  process employing energetic particles to transfer atoms from a target material to a substrate	</td>	</tr>
+<tr>	<td>	add	</td>	<td>	synthesis	</td>	<td>	polyelectrolyte layer-by-layer LbL	</td>	<td>	repeated alternate deposition of oppositely charged polymers onto a surface	</td>	</tr>
+<tr>	<td>	add	</td>	<td>	synthesis	</td>	<td>	Thermal spray	</td>	<td>	deposition of nanoparticles to form a solid film from a plasma-based or combustion-based nanoparticle source	</td>	</tr>
+<tr>	<td>	add	</td>	<td>	synthesis	</td>	<td>	Spin coating	</td>	<td>	creation of a thin film by deposition of a material in solution onto a rotating substrate by utilizing centrifugal force	</td>	</tr>
+<tr>	<td>	add	</td>	<td>	synthesis	</td>	<td>	spray deposition	</td>	<td>	process to deposit material onto the outside or uppermost layer of substrate by pressurization of a liquid through a nozzle to create droplets or aerosols	</td>	</tr>
+<tr>	<td>	add	</td>	<td>	synthesis	</td>	<td>	spray drying	</td>	<td>	 method of forming a dry powder from a liquid or slurry by rapidly drying with a hot gas (https://en.wikipedia.org/wiki/Spray_drying)	</td>	</tr>
+<tr>	<td>	add	</td>	<td>	synthesis	</td>	<td>	surface polymerization	</td>	<td>	creation of a polymer film on a surface from a vapour phase or liquid phase monomer	</td>	</tr>
+<tr>	<td>	add	</td>	<td>	synthesis	</td>	<td>	Pulsed Laser Deposition	</td>	<td>	a PVD technique; laser energy to eject material from a target in the form of a plasma. Especially suited to deposit crystalline layers; the three critical stages of the PLD process, namely laser ablation, plasma formation, and film nucleation and growth https://pmc.ncbi.nlm.nih.gov/articles/PMC10068590/; high-power pulsed laser beam is focused inside a vacuum chamber to strike a target of the material that is to be deposited. This material is vaporized from the target (in a plasma plume) which deposits it as a thin film on a substrate (such as a silicon wafer facing the target) (https://en.wikipedia.org/wiki/Pulsed_laser_deposition)	</td>	</tr>
+<tr>	<td>	remove	</td>	<td>	etching	</td>	<td>	DRIE Bosch etching	</td>	<td>	process that alternates repeatedly between an etching mode and a passivation mode to achieve the etching of nearly vertical structures	</td>	</tr>
+<tr>	<td>	remove	</td>	<td>	etching	</td>	<td>	DRIE Cryogenic etching	</td>	<td>	process in which the substrate is cooled to approximately 163 K to produce nearly vertical etched sidewall structures	</td>	</tr>
+<tr>	<td>	remove	</td>	<td>	etching	</td>	<td>	dry ashing	</td>	<td>	form of chemical etching  in which surface material is spontaneously etched by a neutral or activated gas and forms volatile etch products	</td>	</tr>
+<tr>	<td>	remove	</td>	<td>	etching	</td>	<td>	Focus Ion Beam assisted etching/milling	</td>	<td>	beam of ions (usually gallium) focused through a set of electrostatic lenses to create a small spot on the substrate. The beam removes material from the substrate through physical sputtering. The beam spot can be scanned across the surface to create a pattern. Nanoscale  resolution can be obtained in this process.	</td>	</tr>
+<tr>	<td>	remove	</td>	<td>	etching	</td>	<td>	Inductively coupled plasma etching ICP RIE	</td>	<td>	method by which energy is magnetically coupled into the plasma by a current carrying loop around the chamber, using etching based on ions reacting with substrate surface and hitting it	</td>	</tr>
+<tr>	<td>	remove	</td>	<td>	etching	</td>	<td>	ion beam etching/milling	</td>	<td>	use of a plasma source to produce an ion beam to remove material from a substrate.  varieation of RIE and ICP-RIE; the ions are not attracted to the substrate thanks to electrode configuration, but directly accelerated and shot to the substrate surface, where both physical and chemical reactions determine the material removal	</td>	</tr>
+<tr>	<td>	remove	</td>	<td>	etching	</td>	<td>	Laser ablation	</td>	<td>	process using the energy from a pulsed laser to erode material from the surface of a target. It is a method of producing nanoscale features on a surface	</td>	</tr>
+<tr>	<td>	remove	</td>	<td>	etching	</td>	<td>	laser assisted etching/photochemical etching	</td>	<td>	processes in which light is used to influence or control the etching process. Light-assisted etching is based on the photosensitivity of chemical etching under certain conditions. A desired lateral structure can be produced, depending on the illumination pattern, which is defined by optical imaging during the etching process. This process has been used to prepare laterally structured luminescent porous silicon, for example.	</td>	</tr>
+<tr>	<td>	remove	</td>	<td>	etching	</td>	<td>	radiation track etching	</td>	<td>	formation of a structure by etching along the pathways formed by radiation damage in a solid. EXAMPLE:Porous polymer in which tracks are etched using a selective solvent that only dissolves short chains.	</td>	</tr>
+<tr>	<td>	remove	</td>	<td>	etching	</td>	<td>	RIE	</td>	<td>	form of plasma etching  in which the wafer is placed on a radio-frequency-driven electrode and the counter electrode has a larger area than the driven electrode. Uses both physical and chemical mechanisms to achieve high levels of resolutions. The process is one of the most diverse and most widely used processes. Since the process combines both physical and chemical interactions, the process is fast. The high energy collision from the ionization helps to dissociate the etchant molecules into more reactive species. In the RIE process, cations are produced from reactive gases which are accelerated with high energy to the substrate and chemically react with the item surface. Factors such as applied coil or electrode power, reactant gas flow rates, duty cycles and chamber presures were considered as main process parameters. The plasma beam is generated under low pressure by an electromagnetic field. High energy ions, predominantly bombarding the surface, normally create a local abundance of radicals that react with the surface. RIE can produce very anisotropic profiles as compared with isotropic profiles produced with wet etching	</td>	</tr>
+<tr>	<td>	remove	</td>	<td>	etching	</td>	<td>	wet etching	</td>	<td>	"chemical removal of a surface material with a liquid etchant. chemical removal of a surface material with a liquid etchant; Wet etching is a material removal process that uses liquid chemicals or etchants to remove
+materials from a wafer. The specific patters are defined by masks on the wafer. Materials that are
+not protected by the masks are etched away by liquid chemicals. A wet etching process involves multiple chemical reactions that consume the original reactants
+and produce new reactants. The wet etch process can be described by three basic steps. (1)
+Diffusion of the liquid etchant to the structure that is to be removed. (2) The reaction between the
+liquid etchant and the material being etched away. A reduction-oxidation (redox) reaction
+usually occurs. This reaction entails the oxidation of the material then dissolving the oxidized
+material. (3) Diffusion of the byproducts in the reaction from the reacted surface"	</td>	</tr>
+<tr>	<td>	transform	</td>	<td>	dicing	</td>	<td>	diamond blade dicing	</td>	<td>	process by which items are cut with diamond blade systems, with movement driven by computer loading the dicing layout	</td>	</tr>
+<tr>	<td>	transform	</td>	<td>	dicing	</td>	<td>	laser dicing	</td>	<td>	process by which items are cut with lasers, with movement driven by computer loading the dicing layout	</td>	</tr>
+<tr>	<td>	transform	</td>	<td>	doping	</td>	<td>	ion implantation	</td>	<td>	use of incident flux high energy ions to modify the surface material by damage and recrystallization; use of incident flux high energy ions to add atoms to the semiconductor bulk in order to modify its electrical properties, like conductivity	</td>	</tr>
+<tr>	<td>	transform	</td>	<td>	doping	</td>	<td>	doping by diffusion from solid source	</td>	<td>	solid source substrates, extremely highly doped, are placed close the item undergoing the fabrication, in a furnace, and according to temperature and time it is possibile to regulate the dopant reaching the item itself	</td>	</tr>
+<tr>	<td>	transform	</td>	<td>	lithography	</td>	<td>	3D lithography	</td>	<td>	process in which patterns or structuring can be achieved with nanoscale dimensions in all three dimensions	</td>	</tr>
+<tr>	<td>	transform	</td>	<td>	lithography	</td>	<td>	Additive processing	</td>	<td>	process in which the addition of a layer of new material is used to create a pattern of deposited material on the substrate	</td>	</tr>
+<tr>	<td>	transform	</td>	<td>	lithography	</td>	<td>	block copolymer lithography	</td>	<td>	process in which microphase separation in diblock copolymers is used to create polymer templates with nanoscale patterns	</td>	</tr>
+<tr>	<td>	transform	</td>	<td>	lithography	</td>	<td>	colloidal crystal template lithography	</td>	<td>	process in which crystallized colloidal particles are used to create a 2D or 3D framework for subsequent deposition or etching	</td>	</tr>
+<tr>	<td>	transform	</td>	<td>	lithography	</td>	<td>	dip-pen nanolithography	</td>	<td>	"method in which a scanning tip is used to transfer specific material onto a substrate surface, via a solvent meniscus, for patterning a substrate at length scales below 100 nm. “Dip Pen Nanolithography” was the trade name of a product supplied by NanoInk, Inc. This information is given for the convenience of users of this document and does not constitute an endorsement by ISO of the product named. Equivalent products may be used if they can be shown to lead to the same results.
+[SOURCE:ISO 18115‑2:2013, 5.40]"	</td>	</tr>
+<tr>	<td>	transform	</td>	<td>	lithography	</td>	<td>	ebeam lithography - electron beam lithography	</td>	<td>	"direct write patterning process that uses a focused,
+concentrated stream of electrons to modify the solubility
+of a resist layer"	</td>	</tr>
+<tr>	<td>	transform	</td>	<td>	lithography	</td>	<td>	photolithography/optolithography	</td>	<td>	"process in which electromagnetic radiation is used to
+transfer a mask through a reticle to create a pattern (not
+in ISO: also direct wite technique is considered)"	</td>	</tr>
+<tr>	<td>	transform	</td>	<td>	lithography	</td>	<td>	Nano-imprint lithography	</td>	<td>	"process in which a pattern is transferred by pressing a
+nanoscale template (usually called a die, stamp, mask or
+mould) of the desired pattern in relief into a deformable
+resist, which is then cured thermally or with light"	</td>	</tr>
+<tr>	<td>	transform	</td>	<td>	lithography	</td>	<td>	"Focused ionbeam
+lithography"	</td>	<td>	"direct write patterning process that uses a focused ion
+beam to modify the solubility of a resist layer"	</td>	</tr>
+<tr>	<td>	transform	</td>	<td>	lithography	</td>	<td>	ion induced deposition	</td>	<td>	use of a focused, concentrated stream of ions to bring about or give rise to the localized reaction of an adsorbed molecule to deposit material	</td>	</tr>
+<tr>	<td>	transform	</td>	<td>	lithography	</td>	<td>	ion induced etching	</td>	<td>	use of a focused ion beam to induce the localized reaction of an adsorbed molecule to etch the substrate material	</td>	</tr>
+<tr>	<td>	transform	</td>	<td>	lithography	</td>	<td>	ion projection lithography	</td>	<td>	use of accelerated ions in conjunction with a mask to create nanoscale exposure patterns in resist	</td>	</tr>
+<tr>	<td>	transform	</td>	<td>	lithography	</td>	<td>	micro-contact printing	</td>	<td>	form of soft lithography  in which a soft mould is dipped into an ink and the pattern transferred to a substate by pressing	</td>	</tr>
+<tr>	<td>	transform	</td>	<td>	lithography	</td>	<td>	microfluidic deposition	</td>	<td>	use of micrometre scale or nanoscale  channels in a solid manifold to facilitate the transfer of material from a liquid or solution state into a solid state onto a substrate surface	</td>	</tr>
+<tr>	<td>	transform	</td>	<td>	lithography	</td>	<td>	nanoembossing	</td>	<td>	transfer of a pattern using a template into bulk material rather than into a thin film	</td>	</tr>
+<tr>	<td>	transform	</td>	<td>	lithography	</td>	<td>	natural lithography	</td>	<td>	"process in which the primary pattern is defined by the replication of a pattern that occurs in nature
+EXAMPLE:The stripes that occur on collagen fibres or the pattern formed by strands of RNA. The term refers to the use of a mask or template that does not require the use of a focused beam of radiation to define the pattern."	</td>	</tr>
+<tr>	<td>	transform	</td>	<td>	lithography	</td>	<td>	plasmonic lithography	</td>	<td>	use of nanoscale metallic patterns to guide near-field optical radiation to create nanoscale photolithographic exposure patterns in resist	</td>	</tr>
+<tr>	<td>	transform	</td>	<td>	lithography	</td>	<td>	scanning force probe writing	</td>	<td>	use of a scanning probe microscope (SPM) tip to mark, ink or otherwise locally modify the surface of a substrate	</td>	</tr>
+<tr>	<td>	transform	</td>	<td>	lithography	</td>	<td>	scanning tunnelling microscope chemical vapour deposition STM SVD	</td>	<td>	application of a voltage to an STM tip to facilitate nanoscale CVD  in the proximity of the tip onto a substrate	</td>	</tr>
+<tr>	<td>	transform	</td>	<td>	lithography	</td>	<td>	soft lithography	</td>	<td>	mechanical printing processes in which an elastomeric (or soft) template is used to transfer the pattern	</td>	</tr>
+<tr>	<td>	transform	</td>	<td>	lithography	</td>	<td>	X-ray lithography	</td>	<td>	"process that uses X-ray radiation to expose a mask to create a lithographic pattern
+Note 1 to entry: As X-rays are difficult to focus on a nanoscale-sized beam [(but see extreme ultraviolet lithography (EUV) ], X-ray lithography is used to refer to a printing process, using a mask that has a pattern that consists of regions opaque and transparent to X-rays. The mask typically consists of a membrane of a material that has low X-ray absorption, with a pattern of highly absorbing material (e.g. a metal). Usually, a resist material is used to make the mask."	</td>	</tr>
+<tr>	<td>	transform	</td>	<td>	solution modification	</td>	<td>	resist development	</td>	<td>		</td>	</tr>
+<tr>	<td>	transform	</td>	<td>	thermal processing	</td>	<td>	Silicon dry oxidation	</td>	<td>	 the wafer or other silicon item are inserted into an hermetically sealed furnace chamber where a mixture of O2 and N2 are injected once the internal chamber temperature has reached the target. The O2 reacts with surface Si generating SiO2	</td>	</tr>
+<tr>	<td>	transform	</td>	<td>	thermal processing	</td>	<td>	Silicon wet oxidation	</td>	<td>	the wafer or other silicon item are inserted into a hermetically sealed furnace chamber where a mixture of O2, H2 (together forming the wet oxidizing thanks to the formation of H2O vapour) and N2 are injected once the internal chamber temperature has reached the target. The  vapour reacts with surface Si generating SiO2	</td>	</tr>
+<tr>	<td>	transform	</td>	<td>	thermal processing	</td>	<td>	Sintering	</td>	<td>	the wafer or other item are inserted into a hermetically sealed furnace chamber where specific mixture of N2, H2, Ar are injected once the process temperature has reached the target. This process is aimed at improving the quality of the metal/semiconductor, and in turn on the contact quality and resistance	</td>	</tr>
+<tr>	<td>	transform	</td>	<td>	thermal processing	</td>	<td>	Anneling	</td>	<td>	the wafer or other item are inserted into a hermetically sealed furnace chamber where N2 is injected and the temperature rose until the target. Main aim of this process is recovering of damages induced by previous process steps, mainly ion implantation	</td>	</tr>
+<tr>	<td>	transform	</td>	<td>	thermal processing	</td>	<td>	Drive in	</td>	<td>	the wafer or other item are inserted into a hermetically sealed furnace chamber where N2 is injected and the temperature rose until the target. Main aim of this process is giving energy to implanted or diffused doping atoms in order to allow their integration in the silicon (or other semiconductor) reticle and activate them from the electrical point of view.	</td>	</tr>
+<tr>	<td>	transform	</td>	<td>	thermal processing	</td>	<td>	Baking	</td>	<td>	thermal processing aimed at transforming one or more material layers present on the top of the wafer. Examples are: resist backing, to strengthen it before etching o ion implantation.	</td>	</tr>
+
+
+</body>
+
+
+</html>
