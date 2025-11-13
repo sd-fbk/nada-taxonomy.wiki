@@ -7,7 +7,7 @@
 
 <table border="1">
     <tr>
-        <th font-size="10">technique_group</th>
+        <th>technique_group</th>
         <th>general_technique</th>
         <th>technique</th>
         <th>technique_description</th>
